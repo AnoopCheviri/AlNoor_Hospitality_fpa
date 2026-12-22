@@ -1,0 +1,1 @@
+SELECT p.property_name,COUNT(*) AS records FROM fact_gl_transactions f JOIN dim_properties p ON f.property_id=p.property_id GROUP BY p.property_name;

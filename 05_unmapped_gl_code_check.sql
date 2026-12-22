@@ -1,0 +1,1 @@
+SELECT COUNT(*) AS unmapped_rows FROM fact_gl_transactions f LEFT JOIN dim_coa_usali12 C ON f.gl_code=c.gl_code WHERE c.gl_code IS NULL;

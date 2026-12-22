@@ -1,0 +1,1 @@
+SELECT vendor_name,invoice_no,COUNT()AS times_posted FROM fact_gl_transactions WHERE invoice_no IS NOT NULL GROUP BY invoice_no HAVING COUNT()>1;

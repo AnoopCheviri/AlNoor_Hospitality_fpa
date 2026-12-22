@@ -1,0 +1,1 @@
+SELECT txn_id,posting_date,vendor_name,invoice_no,vendor_trn,amount FROM fact_gl_transactions WHERE gl_code IN (SELECT gl_code FROM dim_coa_usali12 WHERE vat_category='5%')AND vendor_name NOT IN ('GUEST LEDGER','PAYROLL WPS','MANUAL JOURNAL')AND (vendor_trn IS NULL OR TRIM(vendor_trn)=''OR length(TRIM(vendor_trn))<> 15)ORDER BY posting_date;

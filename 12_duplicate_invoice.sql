@@ -1,0 +1,1 @@
+SELECT vendor_name,invoice_no,COUNT(*)AS times_billed,SUM(amount) AS total_aed FROM fact_gl_transactions WHERE invoice_no <>''GROUP BY vendor_name,invoice_no HAVING COUNT(*)>1;

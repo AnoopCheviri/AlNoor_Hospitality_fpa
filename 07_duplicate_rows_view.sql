@@ -1,0 +1,1 @@
+SELECT txn_id,posting_date,vendor_name,invoice_no,amount FROM fact_gl_transactions WHERE invoice_no IN ('DRC-22107','FMS-55319','GFF-88412') ORDER BY invoice_no,posting_date;

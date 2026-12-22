@@ -1,0 +1,1 @@
+SELECT COUNT(*) AS missing_trn FROM fact_gl_transactions WHERE vendor_trn IS NULL OR TRIM(vendor_trn)= '';

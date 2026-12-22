@@ -1,0 +1,1 @@
+SELECT vendor_name,COUNT(*) AS vendor_rows_without_trn FROM fact_gl_transactions WHERE vendor_trn IS NULL OR TRIM(vendor_trn)='' GROUP BY vendor_name ORDER BY vendor_rows_without_trn DESC LIMIT 20;

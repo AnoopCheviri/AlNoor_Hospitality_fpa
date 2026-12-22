@@ -1,0 +1,1 @@
+SELECT txn_id,invoice_date,posting_date,vendor_name,gl_code,amount FROM fact_gl_transactions WHERE invoice_date<'2027-01-01' AND posting_date>='2027-01-01'ORDER BY posting_date;

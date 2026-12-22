@@ -1,0 +1,38 @@
+gl_code,account_name,usali_department,cost_behavior,vat_category
+4010,Rooms Revenue,Rooms,Variable,5%
+4020,F&B Revenue,F&B,Variable,5%
+4030,Spa Revenue,Other Operated,Variable,5%
+4040,Parking Revenue,Other Operated,Variable,5%
+4050,Laundry Service Revenue,Other Operated,Variable,5%
+4060,Event & Banquet Revenue,F&B,Variable,5%
+5010,Rooms Payroll,Rooms,Fixed,Exempt
+5020,Rooms Laundry,Rooms,Variable,5%
+5030,Rooms Amenities,Rooms,Variable,5%
+5040,Housekeeping Supplies,Rooms,Variable,5%
+5050,OTA Commissions,Rooms,Variable,5%
+5110,Food Cost,F&B,Variable,5%
+5120,Beverage Cost,F&B,Variable,5%
+5130,F&B Payroll,F&B,Fixed,Exempt
+5140,F&B Operating Supplies,F&B,Variable,5%
+5210,Spa Payroll,Other Operated,Fixed,Exempt
+5220,Spa Supplies,Other Operated,Variable,5%
+6010,Admin & General Payroll,Admin & General,Fixed,Exempt
+6020,Professional Fees (Audit & Legal),Admin & General,Fixed,5%
+6030,IT Systems & Software,Admin & General,Fixed,5%
+6040,Office Supplies & Printing,Admin & General,Fixed,5%
+6050,Bank Charges & Commissions,Admin & General,Fixed,Exempt
+6060,Insurance,Admin & General,Fixed,Exempt
+6110,Sales & Marketing Payroll,Sales & Marketing,Fixed,Exempt
+6120,Advertising & Promotions,Sales & Marketing,Fixed,5%
+6130,Loyalty & Marketing Events,Sales & Marketing,Variable,5%
+6210,POM Payroll,Property Operations,Fixed,Exempt
+6220,Repairs & Maintenance,Property Operations,Fixed,5%
+6230,Maintenance Contracts (Elevators & HVAC),Property Operations,Fixed,5%
+6310,Utilities Payroll,Utilities,Fixed,Exempt
+6320,Electricity (DEWA),Utilities,Variable,5%
+6330,Water & Sewerage (DEWA),Utilities,Variable,5%
+6340,Waste Removal,Utilities,Variable,5%
+6350,Gas & Fuel,Utilities,Variable,5%
+6410,Property Management Fee,Fixed Charges,Fixed,5%
+6420,Rent / Lease,Fixed Charges,Fixed,5%
+6430,Property Insurance,Fixed Charges,Fixed,Exempt

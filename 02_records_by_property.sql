@@ -1,0 +1,1 @@
+SELECT property_id,COUNT(*)FROM fact_gl_transactions GROUP BY property_id;

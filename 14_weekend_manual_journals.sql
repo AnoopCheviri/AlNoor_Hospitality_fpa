@@ -1,0 +1,1 @@
+SELECT txn_id,posting_date,strftime('%W',posting_date)AS weekday_num,property_id,gl_code,amount,vendor_name FROM fact_gl_transactions WHERE strftime('%w',posting_date)IN ('0','6') AND amount>25000 AND amount % 1000=0 ORDER BY posting_date;

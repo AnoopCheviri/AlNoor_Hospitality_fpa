@@ -1,0 +1,1 @@
+SELECT COUNT(*) AS missing_amounts FROM fact_gl_transactions WHERE amount IS NULL;
