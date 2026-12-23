@@ -2,6 +2,8 @@
 
 A portfolio project modelling a three-hotel Dubai hospitality group: 2,681 ledger transactions across 24 months, monthly operational KPIs, a driver-based budget, six automated audit tests, and a three-page Power BI dashboard.
 
+The dataset is synthetic: it was built for this self-directed portfolio project for a fictional three-hotel group, and no client data is in it.
+
 ## Business problem
 
 A hotel group wants to know three things at year end: did we make the profit we planned, why not, and is anything leaking. This project answers all three from the raw ledger rather than from a summary someone prepared by hand.
